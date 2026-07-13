@@ -1,0 +1,8 @@
+- The Handbook from the previous year is now updated
+    - We need to start looking if we need to make updates there for next year (we definitely do! Jean Luca will take an initial stab at it)
+- 88 papers last year ~120 (20%)
+    - Ball park number is 120 papers? Trilce mentions this, but Veronica/Sally are discussing
+    - Once they have a final number, I asked them to let us know so we can resize appropriately, if needed
+    - We have 73 committee members today, and we might need to increase the number of reviewers. How much can we?
+- I listed the criteria we mentioned for the ADAE Award, and Veronica agrees to make the criteria more explicit and document them for future SCs
+    - What we have there seems okay, but we need to provide a finalized version (e.g., scoring criteria, weights) to them
